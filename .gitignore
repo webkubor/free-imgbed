@@ -12,3 +12,9 @@ __pycache__/
 
 # Claude Code 本地目录（worktree 与本地设置），不入库
 .claude/
+
+# VitePress 构建期临时产物（时间戳命名，每次构建新生成）
+docs/.vitepress/*.timestamp-*.mjs
+docs/.vitepress/data/*.timestamp-*.mjs
+docs/.vitepress/.temp*/
+_tmp_*
