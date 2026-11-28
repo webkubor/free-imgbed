@@ -24,7 +24,6 @@
 | jianpu-editor | `xianling-music/logo-light.svg` + `xianling-music/logo-dark.svg` | 复用仙灵音乐组织标识 |
 | kyvault | `kyvault/app-preview.png` | Ky.app 现用图标，透明标志另附 |
 | nativecrew | `nativecrew/logo.svg` | 项目定稿 |
-| reel-kit | `reel-kit/mark-v3.svg` + `reel-kit/mark-v3-dark.svg` | 定稿 |
 | scorecard | `scorecard/mark-v3.svg` + `scorecard/mark-v3-dark.svg` | 定稿 |
 | supercli | `supercli/mark-v3.svg` + `supercli/mark-v3-dark.svg` | 定稿 |
 | vite-plugin-agent-eyes | `vite-plugin-agent-eyes/mark-v3.svg` + `vite-plugin-agent-eyes/mark-v3-dark.svg` | 定稿 |
@@ -50,7 +49,7 @@
 - **Bloom for Typora**：项目仅有花形 favicon；README 目前展示 banner，需按主题品牌另行确定正式字标或 logo。
 - **Boiling Snow**：README 顶部现有 banner/宣传图，不能仅凭文件名或 alt 文本认定它们是 logo。
 - **有 banner、缺独立 logo**：Boiling Snow、Bloom for Typora、dsh-bloom-theme、ego-lite-ref。先保留现有 banner；在各项目确定专属视觉后再增补 logo。
-- **未列入现役展示**：device-passport 的项目链接已无法解析。dsh-llm-hub 的插件入口使用另一枚图标，旧图床标识仍保留原直链。
+- **未列入现役展示**：device-passport 的项目链接已无法解析。dsh-llm-hub 的插件入口使用另一枚图标，reel-kit 仓库已迁移为 muse-tv，官网也换用了另一枚标识。原素材直链保留。
 - **无可确认源图的自有项目**：ai-sse-kit、cs-mcp、ui-craft、im-notify-kit、mlx-vlm-kit、path-guard、charmoji-sticker-skill、deadcode-reaper-skill、release-sync-skill、writing-standard-skills、suno-publisher、vite-plugin-refresh-guard 等。先保留文本标题，不自动生成相同模板的占位 logo。
 
 后续新增：先核对项目源文件、视觉用途及名称；优先用合格 SVG。确认实际使用后写入 `brand/*.json` 并在本表登记，迁移使用方引用，最后刷新画廊与评审页。U 盘原始素材不动。
