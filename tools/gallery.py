@@ -3,13 +3,12 @@
 import argparse
 import html
 import importlib.util
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/'
 START = '<!-- logo-gallery:start -->'
 END = '<!-- logo-gallery:end -->'
-SKIP = {'docs', 'tools', 'web', 'blog', 'temp', 'node_modules', 'design', 'brand'}
 TARGETS = ('README.md', 'docs/guide/logo-gallery.md')
 spec = importlib.util.spec_from_file_location('check_brand', ROOT / 'tools/check-brand.py')
 contract = importlib.util.module_from_spec(spec)
@@ -19,24 +18,8 @@ spec.loader.exec_module(contract)
 def entries(manifests=None):
     if manifests is None:
         manifests = contract.load_manifests()
-    asset_dirs = {PurePosixPath(m['asset']).parts[0] for m in manifests}
-    result = [(m['id'], m['asset'], m['darkAsset']) for m in manifests]
-    for directory in sorted(ROOT.iterdir()):
-        if not directory.is_dir() or directory.name.startswith('.') or directory.name in SKIP:
-            continue
-        if directory.name in asset_dirs:
-            continue
-        # Projects without a manifest use their current logo file.
-        asset = next((directory / name for name in ('mark-v3.svg', 'logo-v2.svg', 'logo.svg', 'logo.png',
-                     'logo.webp', 'icon.svg', 'logo-icon.webp', 'logo-icon.png')
-                      if (directory / name).is_file()), None)
-        if asset:
-            dark = directory / 'mark-v3-dark.svg'
-            if not dark.is_file():
-                dark = directory / 'logo-dark.svg'
-            result.append((directory.name, asset.relative_to(ROOT).as_posix(),
-                           dark.relative_to(ROOT).as_posix() if dark.is_file() else None))
-    return sorted(result)
+    return sorted((m['id'], m['asset'], m['darkAsset'])
+                  for m in manifests if m['status'] == 'ready')
 
 
 def build(site_theme=False):

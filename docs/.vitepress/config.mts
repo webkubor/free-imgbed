@@ -12,8 +12,7 @@ export default defineConfig({
       { text: '指南', link: '/guide/getting-started' },
       { text: '图标包', items: [{ text: '社交平台', link: '/guide/social-icons' }, { text: '银行', link: '/guide/bank-icons' }] },
       { text: '模板', link: '/guide/templates' },
-      { text: '标识评审', link: '/design/logo-review.html' },
-      { text: '待设计', link: '/design/logo-briefs.html' },
+      { text: '现役标识预览', link: '/design/logo-review.html' },
       { text: 'GitHub', link: 'https://github.com/webkubor/free-imgbed' }
     ],
     sidebar: [
@@ -26,8 +25,7 @@ export default defineConfig({
           { text: '项目 logo 墙', link: '/guide/logo-gallery' },
           { text: '社交平台图标包', link: '/guide/social-icons' },
           { text: '银行徽标', link: '/guide/bank-icons' },
-          { text: '新旧标识评审', link: '/design/logo-review.html' },
-          { text: '待设计任务', link: '/design/logo-briefs.html' }
+          { text: '现役标识预览', link: '/design/logo-review.html' },
         ]
       },
       {

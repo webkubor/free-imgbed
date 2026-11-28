@@ -83,7 +83,7 @@ def load_manifests(root=ROOT):
         for source in d["sourceFiles"]:
             relative_path(source)  # Remote production files need not live in this asset repo.
         require(len(set(d["sourceFiles"])) == len(d["sourceFiles"]), "duplicate sourceFiles")
-        require(d["status"] in {"draft", "ready", "review"}, "invalid status")
+        require(d["status"] in {"draft", "inactive", "ready", "review"}, "invalid status")
         if "galleryUrl" in d:
             url = d["galleryUrl"]
             require(isinstance(url, str) and not any(ch.isspace() or ch == chr(92) for ch in url), "invalid gallery URL")
