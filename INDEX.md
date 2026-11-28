@@ -1,7 +1,8 @@
 # Image Index
 
-> 快照: 2026-11-28 09:16 UTC ｜ 45 directories, 332 images ｜ 由 tools/index.sh 生成，勿手工编辑
+> 快照: 2026-11-28 12:12 UTC ｜ 46 directories, 914 images ｜ 由 tools/index.sh 生成，勿手工编辑
 
+- [ai-icons/](ai-icons/) — 582 images
 - [ai-orb/](ai-orb/) — 2 images
 - [bank-icons/](bank-icons/) — 31 images
 - [blog/](blog/) — 36 images

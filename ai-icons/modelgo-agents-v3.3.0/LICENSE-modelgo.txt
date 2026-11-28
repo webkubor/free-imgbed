@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 webkubor / ModelGo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+图标资源来自 @lobehub/icons (https://github.com/lobehub/lobe-icons)，MIT License，
+Copyright (c) 2023 LobeHub。各品牌 logo 版权归其所有者，本库仅作标识性使用。
+
+Strix 标识来源：https://strix.ai/icon.svg（path 保留，填色改为 currentColor）。
+相同标识的官方仓库：https://github.com/usestrix/strix/tree/9ed84f99c8f13fc921baebc59e0c696108cfab3e，
+Apache-2.0，Copyright 2025 OmniSecure Inc.。本库仅用该标识说明应用身份；
+不主张该官网 SVG 获得额外商标许可，也不将第三方标识改授 MIT。
+
+Portkey 标识来源：https://cfassets.portkey.ai/logo/dew-color.svg（原 SVG）。
+来源核对：https://github.com/Portkey-AI/gateway/blob/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md。
+该仓代码采用 MIT，Copyright (c) 2024 Portkey, Inc；品牌标识版权归其所有者。
+本库仅作标识性使用，不将代码许可视为商标授权。
+
+HeyGen 标识取自官方 Brand Kit 的 HeyGen Symbol 青色版本，原文件未作修改：
+https://cdn.sanity.io/images/pdhqcmb1/production/2f10adf1647be669f303154766cdea08ad83deb6-132x132.svg
+使用依据：https://www.heygen.com/en-gb/brand-kit 的 HeyGen Trademark Guidelines。
+品牌资产版权与商标均归 HeyGen Inc.，仅用于标明 HeyGen 模型来源；不表示合作或背书，
+不将该品牌资产改授本库代码的 MIT 许可。使用时应保留原色、比例和间距，不裁切或添加效果。
