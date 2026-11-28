@@ -11,10 +11,11 @@ import base64
 import html
 import importlib.util
 import json
+import re
 import mimetypes
 import shutil
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 spec = importlib.util.spec_from_file_location("check_brand", ROOT / "tools/check-brand.py")
@@ -102,6 +103,25 @@ def download_link(asset, label=None):
             f'{E(label or asset)}</a>')
 
 
+def load_briefs():
+    data = json.loads((ROOT / 'design/briefs.json').read_text())
+    seen = set()
+    for project in data['projects']:
+        id_ = project['id']
+        contract.require(isinstance(id_, str) and re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', id_),
+                         f'invalid brief manifest id: {id_}')
+        contract.require(id_ not in seen, f'duplicate brief manifest id: {id_}')
+        seen.add(id_)
+        repo = urlsplit(project['repo'])
+        if id_ == 'typora-bloom-theme':
+            contract.require(repo.path == '/webkubor/typora-Bloom-theme',
+                             'typora-bloom-theme must map to the production repository')
+        contract.require(repo.scheme == 'https' and repo.hostname in {'github.com', 'gitlab.com'}
+                         and re.fullmatch(r'/[\w.-]+(?:/[\w.-]+)?', repo.path)
+                         and not repo.query and not repo.fragment, f'invalid production repo: {project["repo"]}')
+    return data
+
+
 def source_link(repo, file):
     base = repo if repo.startswith("https://") else "https://github.com/" + repo
     return base + ("/-/blob/HEAD/" if "gitlab.com" in base else "/blob/HEAD/") + quote(file, safe="/")
@@ -166,6 +186,39 @@ Design token：
 <figure class="preview"><div class="stage" data-bg="dark"><img src="{dark}" data-light="{light}" data-dark="{dark}" data-name="{E(m['name'])} 现役标识" alt="{E(m['name'])} 现役标识，深底版本" width="64" height="64"></div><figcaption>{'深底版本<br>' + download_link(m['darkAsset'], '深底 SVG') if m['darkAsset'] else '明暗共用同一 SVG'}</figcaption></figure></div>
 {swatches(m['tokens'])}<h3>来源与本次理念</h3><p class="rationale">{E(m['rationale'])}</p>{sources(m['sourceRepo'], m['sourceFiles'])}<p class="meta">证据按 manifest 原文展示；其中历史渲染记录不算本次执行。</p>{copy_task(m['id'],m['name'],prompt)}</article>''')
     return shell(f"{len(manifests)} 项现役标识", "查看现役标识的浅底与深底版本，切换背景和真实像素尺寸。选色理由保留“既有色 / 本次派生色”的区别。", '<div class="grid">' + ''.join(cards) + '</div>', True)
+
+
+def briefs_page(data):
+    cards = []
+    for p in data['projects']:
+        source_repo = urlsplit(p['repo']).path.strip('/')
+        production_name = source_repo.rsplit('/', 1)[-1]
+        token = {"primary": p['suggestedColors'][0], "accent": p['suggestedColors'][1],
+                 "onLight": p['suggestedColors'][2], "onDark": None, "background": "transparent"}
+        prompt = f'''为开源项目「{production_name}」设计独立 logo。请先读取生产资料，不要声称已经向其它模型转交。
+生产仓库：{p['repo']}
+生产仓名 → 本仓规范 id：{production_name} → {p['id']}（manifest 文件名和 id 使用规范 id；当目录名不同于规范 id 时，在 manifest 记录 dir 为实际资产目录）。
+manifest sourceRepo：{source_repo}
+资料：
+''' + '\n'.join(source_link(p['repo'], f) for f in p['sourceFiles']) + f'''
+项目定位：{p['description']}
+调性建议：{p['tone']}
+现有素材与边界：{p['assetNote']}
+形态研究方向（建议，不是既有品牌寓意）：{p['direction']}
+选色证据状态：{data['palettePolicy']}
+候选 design token（待核验与修订，onDark 尚未确定，不可当成批准规范直接投产）：
+{json.dumps(token, ensure_ascii=False, indent=2)}
+完整交付要求：
+1. 设计 token：列 primary / accent / onLight / onDark 的准确六位 hex、透明背景、1:1 网格及留白规则。区分用户给定值、源码既有值、旧素材取样值与本次建议；提供生产文件链接和行号。无法访问的资料明确记为未核验，不能虚构品牌证据。
+2. 设计理念：1–3 句解释形态如何联系产品、为何选色；新解释不能冒充旧作者意图。优先遵循用户的 token、理念和已有 SVG；有冲突时明确记录取舍。
+3. 完整 SVG：交付可直接保存的代码，正方 viewBox，透明画布，有 title、role=img 和 aria-label 或有效 aria-labelledby；不依赖脚本、字体、位图、外链或 filter。可使用路径化字母与基础几何，风格随用户要求，不套通用禁令。
+4. 深浅主题：若前景不能同时适配，另交 darkAsset；在 #FFFFFF 和 #0D1117 上实际渲染 32px，并附 64/128px 预览。检查 alpha 角块、边界、主体留白和空图，不能仅搜索 rect 判透明。报告实际检查与未覆盖范围。
+5. 落仓：新增 brand/{p['id']}.json，id 填 {p['id']}，sourceRepo 填 {source_repo}；填写 name、sourceFiles、asset、darkAsset、tokens、rationale、status。asset / darkAsset 路径统一放入 {p['id']}/；若现有生产目录名不同（如 typora 使用 typora-Bloom-theme），继续用该目录并填写 manifest 的 dir 字段。每项目只保留现役 logo 与必要的深底版本；更新使用方引用后移除弃用 logo，并刷新画廊与评审页。
+本任务是新设计委托，没有已完成 SVG 可附；请以完整 SVG 成品结束，不只返回位图、提示词或外部下载占位链接。
+'''
+        cards.append(f'''<article class="card" aria-labelledby="name-{E(p['id'])}"><div class="card-head"><h2 id="name-{E(p['id'])}">{E(p['id'])}</h2><span class="tag">待设计 / 品牌未确认</span></div><p>{E(p['description'])}</p><p class="meta">{E(p['assetNote'])}</p><h3>建议色板 · 非既有品牌</h3>{swatches({f'候选 {i+1}': c for i,c in enumerate(p['suggestedColors'])})}<p class="rationale">{E(p['direction'])}</p><h3>生产资料</h3>{sources(p['repo'],p['sourceFiles'])}{copy_task(p['id'],p['id'],prompt)}</article>''')
+    excluded = '<aside class="notice excluded"><h2>不列入新设计委托</h2>' + ''.join(f'<p><a href="{E(p["source"])}">{E(p["id"])}</a>：{E(p["reason"])}</p>' for p in data['excluded']) + '</aside>'
+    return shell(f"{len(cards)} 项真实待设计任务", "只列本地生产仓库与 README 已核对、且本仓尚无确认独立标识的项目。此处是可复制的设计委托，尚未向任何用户模型发送。", '<div class="notice">' + E(data['palettePolicy']) + '</div><div class="grid">' + ''.join(cards) + '</div>' + excluded)
 
 
 def main():
