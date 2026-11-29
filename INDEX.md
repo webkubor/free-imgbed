@@ -1,6 +1,6 @@
 # Image Index
 
-> 快照: 2026-11-29 15:21 UTC ｜ 47 directories, 917 images ｜ 由 tools/index.sh 生成，勿手工编辑
+> 快照: 2026-11-29 15:26 UTC ｜ 47 directories, 916 images ｜ 由 tools/index.sh 生成，勿手工编辑
 
 - [ai-icons/](ai-icons/) — 582 images
 - [ai-orb/](ai-orb/) — 2 images
@@ -17,7 +17,7 @@
 - [facet/](facet/) — 17 images
 - [fovea/](fovea/) — 10 images
 - [free-imgbed/](free-imgbed/) — 2 images
-- [gham/](gham/) — 3 images
+- [gham/](gham/) — 2 images
 - [harnessweight/](harnessweight/) — 2 images
 - [hypit/](hypit/) — 13 images
 - [kyvault/](kyvault/) — 3 images
