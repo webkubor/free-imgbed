@@ -6,7 +6,7 @@ import importlib.util
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/'
+BASE = 'https://img.webkubor.online/brand/'
 START = '<!-- logo-gallery:start -->'
 END = '<!-- logo-gallery:end -->'
 TARGETS = ('README.md', 'docs/guide/logo-gallery.md')
@@ -25,11 +25,9 @@ def entries(manifests=None):
 def build(site_theme=False):
     manifests = contract.load_manifests()
     organizations = {m['id'] for m in manifests if m.get('kind') == 'organization'}
-    preview_urls = {m['id']: m['galleryUrl'] for m in manifests if 'galleryUrl' in m}
-    behavior = ('文档随站内主题开关显示对应 `darkAsset`（以根元素 `.dark` 为准）'
-                if site_theme else '深色主题用 `<picture>` 按系统偏好加载对应 `darkAsset`')
+    behavior = '随站内主题切换深浅版本' if site_theme else '随系统主题切换深浅版本'
     lines = [START, '', '## 🖼 项目 logo 墙', '',
-             f'收录 GitHub 组织和项目的现役标识。{behavior}。', '']
+             f'标识直接读取 R2 图床的固定地址，{behavior}。', '']
     if site_theme:
         lines.extend(['<style>',
                       '.brand-gallery-dark { display: none !important; }',
@@ -39,15 +37,16 @@ def build(site_theme=False):
     organization_rows = []
     project_rows = []
     for id_, asset, dark in entries(manifests):
-        preview_url = preview_urls.get(id_)
-        source_url = html.escape(preview_url or BASE + asset)
+        slug = html.escape(id_)
+        source_url = f'{BASE}{slug}/logo.svg'
         image = f'<img src="{source_url}" width="120" height="120" alt="{html.escape(id_)} logo">'
-        if dark and not preview_url:
+        if dark:
+            dark_url = f'{BASE}{slug}/logo-dark.svg'
             if site_theme:
                 image = image.replace('<img ', '<img class="brand-gallery-light" ', 1)
-                image += f'<img class="brand-gallery-dark" src="{BASE}{html.escape(dark)}" width="120" height="120" alt="{html.escape(id_)} logo">'
+                image += f'<img class="brand-gallery-dark" src="{dark_url}" width="120" height="120" alt="{slug} logo">'
             else:
-                image = f'<picture><source media="(prefers-color-scheme: dark)" srcset="{BASE}{html.escape(dark)}">{image}</picture>'
+                image = f'<picture><source media="(prefers-color-scheme: dark)" srcset="{dark_url}">{image}</picture>'
         if id_ in organizations:
             organization_rows.append(f'| [{id_}](https://github.com/{id_}) | {image} | `{asset}` |')
         else:

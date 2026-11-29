@@ -39,35 +39,35 @@ VitePress 教程： [快速开始](docs/guide/getting-started.md) · [命名与�
 
 ## 🖼 项目 logo 墙
 
-收录 GitHub 组织和项目的现役标识。深色主题用 `<picture>` 按系统偏好加载对应 `darkAsset`。
+标识直接读取 R2 图床的固定地址，随系统主题切换深浅版本。
 
 ### GitHub 组织
 
 | 组织 | 标识 | 文件 |
 |---|---|---|
-| [museav-ai](https://github.com/museav-ai) | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/museav-ai/logo.svg" width="120" height="120" alt="museav-ai logo"> | `museav-ai/logo.svg` |
-| [supercli-site](https://github.com/supercli-site) | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/supercli/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/supercli/mark-v3.svg" width="120" height="120" alt="supercli-site logo"></picture> | `supercli/mark-v3.svg` |
-| [xianling-music](https://github.com/xianling-music) | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-light.svg" width="120" height="120" alt="xianling-music logo"></picture> | `xianling-music/logo-light.svg` |
+| [museav-ai](https://github.com/museav-ai) | <img src="https://img.webkubor.online/brand/museav-ai/logo.svg" width="120" height="120" alt="museav-ai logo"> | `museav-ai/logo.svg` |
+| [supercli-site](https://github.com/supercli-site) | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/supercli-site/logo-dark.svg"><img src="https://img.webkubor.online/brand/supercli-site/logo.svg" width="120" height="120" alt="supercli-site logo"></picture> | `supercli/mark-v3.svg` |
+| [xianling-music](https://github.com/xianling-music) | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/xianling-music/logo-dark.svg"><img src="https://img.webkubor.online/brand/xianling-music/logo.svg" width="120" height="120" alt="xianling-music logo"></picture> | `xianling-music/logo-light.svg` |
 
 ### 项目标识
 
 | 项目 | 标识 | 文件 |
 |---|---|---|
-| chat-mood-gen | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/chat-mood-gen/mark-v4-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/chat-mood-gen/mark-v4.svg" width="120" height="120" alt="chat-mood-gen logo"></picture> | `chat-mood-gen/mark-v4.svg` |
-| claude-usage-statusline | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/claude-usage-statusline/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/claude-usage-statusline/mark-v3.svg" width="120" height="120" alt="claude-usage-statusline logo"></picture> | `claude-usage-statusline/mark-v3.svg` |
-| facet | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/facet/mark-v3.svg" width="120" height="120" alt="facet logo"></picture> | `facet/mark-v3.svg` |
-| fovea | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/fovea/logo-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/fovea/logo.svg" width="120" height="120" alt="fovea logo"></picture> | `fovea/logo.svg` |
-| free-imgbed | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/free-imgbed/mark-v3.svg" width="120" height="120" alt="free-imgbed logo"> | `free-imgbed/mark-v3.svg` |
-| harnessweight | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/harnessweight/logo-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/harnessweight/logo.svg" width="120" height="120" alt="harnessweight logo"></picture> | `harnessweight/logo.svg` |
-| jianpu-editor | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-light.svg" width="120" height="120" alt="jianpu-editor logo"></picture> | `xianling-music/logo-light.svg` |
-| kyvault | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/kyvault/app-preview.png" width="120" height="120" alt="kyvault logo"> | `kyvault/logo.svg` |
-| muse-tv | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/muse-tv/mark-v4.svg" width="120" height="120" alt="muse-tv logo"> | `muse-tv/mark-v4.svg` |
-| nativecrew | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/nativecrew/logo.svg" width="120" height="120" alt="nativecrew logo"> | `nativecrew/logo.svg` |
-| scorecard | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/scorecard/mark-v4.svg" width="120" height="120" alt="scorecard logo"> | `scorecard/mark-v4.svg` |
-| supercli | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/supercli/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/supercli/mark-v3.svg" width="120" height="120" alt="supercli logo"></picture> | `supercli/mark-v3.svg` |
-| vite-plugin-agent-eyes | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/vite-plugin-agent-eyes/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/vite-plugin-agent-eyes/mark-v3.svg" width="120" height="120" alt="vite-plugin-agent-eyes logo"></picture> | `vite-plugin-agent-eyes/mark-v3.svg` |
-| voxflow | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/voxflow/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/voxflow/mark-v3.svg" width="120" height="120" alt="voxflow logo"></picture> | `voxflow/mark-v3.svg` |
-| wallpaper-generator | <img src="https://wallpaper.webkubor.online/logo.svg" width="120" height="120" alt="wallpaper-generator logo"> | `wallpaper-generator/mark-v4.svg` |
-| xiaobai-kanban | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xiaobai-kanban/logo-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xiaobai-kanban/logo.svg" width="120" height="120" alt="xiaobai-kanban logo"></picture> | `xiaobai-kanban/logo.svg` |
+| chat-mood-gen | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/chat-mood-gen/logo-dark.svg"><img src="https://img.webkubor.online/brand/chat-mood-gen/logo.svg" width="120" height="120" alt="chat-mood-gen logo"></picture> | `chat-mood-gen/mark-v4.svg` |
+| claude-usage-statusline | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/claude-usage-statusline/logo-dark.svg"><img src="https://img.webkubor.online/brand/claude-usage-statusline/logo.svg" width="120" height="120" alt="claude-usage-statusline logo"></picture> | `claude-usage-statusline/mark-v3.svg` |
+| facet | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/facet/logo-dark.svg"><img src="https://img.webkubor.online/brand/facet/logo.svg" width="120" height="120" alt="facet logo"></picture> | `facet/mark-v3.svg` |
+| fovea | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/fovea/logo-dark.svg"><img src="https://img.webkubor.online/brand/fovea/logo.svg" width="120" height="120" alt="fovea logo"></picture> | `fovea/logo.svg` |
+| free-imgbed | <img src="https://img.webkubor.online/brand/free-imgbed/logo.svg" width="120" height="120" alt="free-imgbed logo"> | `free-imgbed/mark-v3.svg` |
+| harnessweight | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/harnessweight/logo-dark.svg"><img src="https://img.webkubor.online/brand/harnessweight/logo.svg" width="120" height="120" alt="harnessweight logo"></picture> | `harnessweight/logo.svg` |
+| jianpu-editor | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/jianpu-editor/logo-dark.svg"><img src="https://img.webkubor.online/brand/jianpu-editor/logo.svg" width="120" height="120" alt="jianpu-editor logo"></picture> | `xianling-music/logo-light.svg` |
+| kyvault | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/kyvault/logo-dark.svg"><img src="https://img.webkubor.online/brand/kyvault/logo.svg" width="120" height="120" alt="kyvault logo"></picture> | `kyvault/logo.svg` |
+| muse-tv | <img src="https://img.webkubor.online/brand/muse-tv/logo.svg" width="120" height="120" alt="muse-tv logo"> | `muse-tv/mark-v4.svg` |
+| nativecrew | <img src="https://img.webkubor.online/brand/nativecrew/logo.svg" width="120" height="120" alt="nativecrew logo"> | `nativecrew/logo.svg` |
+| scorecard | <img src="https://img.webkubor.online/brand/scorecard/logo.svg" width="120" height="120" alt="scorecard logo"> | `scorecard/mark-v4.svg` |
+| supercli | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/supercli/logo-dark.svg"><img src="https://img.webkubor.online/brand/supercli/logo.svg" width="120" height="120" alt="supercli logo"></picture> | `supercli/mark-v3.svg` |
+| vite-plugin-agent-eyes | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/vite-plugin-agent-eyes/logo-dark.svg"><img src="https://img.webkubor.online/brand/vite-plugin-agent-eyes/logo.svg" width="120" height="120" alt="vite-plugin-agent-eyes logo"></picture> | `vite-plugin-agent-eyes/mark-v3.svg` |
+| voxflow | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/voxflow/logo-dark.svg"><img src="https://img.webkubor.online/brand/voxflow/logo.svg" width="120" height="120" alt="voxflow logo"></picture> | `voxflow/mark-v3.svg` |
+| wallpaper-generator | <img src="https://img.webkubor.online/brand/wallpaper-generator/logo.svg" width="120" height="120" alt="wallpaper-generator logo"> | `wallpaper-generator/mark-v4.svg` |
+| xiaobai-kanban | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.webkubor.online/brand/xiaobai-kanban/logo-dark.svg"><img src="https://img.webkubor.online/brand/xiaobai-kanban/logo.svg" width="120" height="120" alt="xiaobai-kanban logo"></picture> | `xiaobai-kanban/logo.svg` |
 
 <!-- logo-gallery:end -->
