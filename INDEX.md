@@ -1,6 +1,6 @@
 # Image Index
 
-> 快照: 2026-11-29 04:52 UTC ｜ 45 directories, 913 images ｜ 由 tools/index.sh 生成，勿手工编辑
+> 快照: 2026-11-29 05:47 UTC ｜ 45 directories, 912 images ｜ 由 tools/index.sh 生成，勿手工编辑
 
 - [ai-icons/](ai-icons/) — 582 images
 - [ai-orb/](ai-orb/) — 2 images
@@ -33,7 +33,7 @@
 - [qingjian/](qingjian/) — 1 images
 - [reel-kit/](reel-kit/) — 4 images
 - [reverse-skill/](reverse-skill/) — 3 images
-- [scorecard/](scorecard/) — 2 images
+- [scorecard/](scorecard/) — 1 images
 - [social-icons/](social-icons/) — 92 images
 - [supercli/](supercli/) — 5 images
 - [tombstone-reaper/](tombstone-reaper/) — 1 images

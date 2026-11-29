@@ -23,7 +23,7 @@
 | jianpu-editor | `xianling-music/logo-light.svg` + `xianling-music/logo-dark.svg` | 复用仙灵音乐组织标识 |
 | kyvault | `kyvault/app-preview.png` | Ky.app 现用图标，透明标志另附 |
 | nativecrew | `nativecrew/logo.svg` | 项目定稿 |
-| scorecard | `scorecard/mark-v3.svg` + `scorecard/mark-v3-dark.svg` | 定稿 |
+| scorecard | `scorecard/mark-v4.svg` | S2 品牌署名，深浅底共用 |
 | supercli | `supercli/mark-v3.svg` + `supercli/mark-v3-dark.svg` | 定稿 |
 | vite-plugin-agent-eyes | `vite-plugin-agent-eyes/mark-v3.svg` + `vite-plugin-agent-eyes/mark-v3-dark.svg` | 定稿 |
 | voxflow | `voxflow/mark-v3.svg` + `voxflow/mark-v3-dark.svg` | 定稿 |
