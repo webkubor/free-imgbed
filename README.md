@@ -45,7 +45,6 @@ VitePress 教程： [快速开始](docs/guide/getting-started.md) · [命名与�
 
 | 组织 | 标识 | 文件 |
 |---|---|---|
-| [cortexos-dev](https://github.com/cortexos-dev) | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/cortexos-dev/logo.svg" width="120" height="120" alt="cortexos-dev logo"> | `cortexos-dev/logo.svg` |
 | [museav-ai](https://github.com/museav-ai) | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/museav-ai/logo.svg" width="120" height="120" alt="museav-ai logo"> | `museav-ai/logo.svg` |
 | [supercli-site](https://github.com/supercli-site) | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/supercli/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/supercli/mark-v3.svg" width="120" height="120" alt="supercli-site logo"></picture> | `supercli/mark-v3.svg` |
 | [xianling-music](https://github.com/xianling-music) | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-light.svg" width="120" height="120" alt="xianling-music logo"></picture> | `xianling-music/logo-light.svg` |

@@ -52,7 +52,6 @@
 | ai-orb | 状态球是产品本体，本仓未确认独立品牌图 | [README](https://github.com/webkubor/ai-orb/blob/HEAD/README.md) |
 | ui-craft | CSS 对比度、计量与评审证据工具 | [README](https://github.com/webkubor/ui-craft/blob/HEAD/README.md) |
 | vite-plugin-refresh-guard | 新部署后的刷新策略插件 | [README](https://github.com/webkubor/vite-plugin-refresh-guard/blob/HEAD/README.md) |
-| cs-mcp | CLI 能力网络入口 | [README](https://github.com/webkubor/cs-mcp/blob/HEAD/README.md) |
 | im-notify-kit | 飞书 / 企业微信通知发送层 | [README](https://github.com/webkubor/im-notify-kit/blob/HEAD/README.md) |
 | ai-sse-kit | SSE 分帧与增量接收套件 | [README](https://github.com/webkubor/ai-sse-kit/blob/HEAD/README.md) |
 | mlx-vlm-kit | 一个 Python 本地视觉引擎，不虚构第二个 Python 仓任务 | [README](https://github.com/webkubor/mlx-vlm-kit/blob/HEAD/README.md) |

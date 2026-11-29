@@ -6,7 +6,6 @@
 
 | 组织 | 现役标识 |
 |---|---|
-| [cortexos-dev](https://github.com/cortexos-dev) | `cortexos-dev/logo.svg` |
 | [museav-ai](https://github.com/museav-ai) | `museav-ai/logo.svg` |
 | [supercli-site](https://github.com/supercli-site) | `supercli/mark-v3.svg` + `supercli/mark-v3-dark.svg` |
 | [xianling-music](https://github.com/xianling-music) | `xianling-music/logo-light.svg` + `xianling-music/logo-dark.svg` |
@@ -50,6 +49,6 @@
 - **Boiling Snow**：README 顶部现有 banner/宣传图，不能仅凭文件名或 alt 文本认定它们是 logo。
 - **有 banner、缺独立 logo**：Boiling Snow、Bloom for Typora、dsh-bloom-theme、ego-lite-ref。先保留现有 banner；在各项目确定专属视觉后再增补 logo。
 - **未列入现役展示**：device-passport 的项目链接已无法解析。dsh-llm-hub 的插件入口使用另一枚图标，reel-kit 仓库已迁移为 muse-tv，官网也换用了另一枚标识。原素材直链保留。
-- **无可确认源图的自有项目**：ai-sse-kit、cs-mcp、ui-craft、im-notify-kit、mlx-vlm-kit、path-guard、charmoji-sticker-skill、deadcode-reaper-skill、release-sync-skill、writing-standard-skills、suno-publisher、vite-plugin-refresh-guard 等。先保留文本标题，不自动生成相同模板的占位 logo。
+- **无可确认源图的自有项目**：ai-sse-kit、ui-craft、im-notify-kit、mlx-vlm-kit、path-guard、charmoji-sticker-skill、deadcode-reaper-skill、release-sync-skill、writing-standard-skills、suno-publisher、vite-plugin-refresh-guard 等。先保留文本标题，不自动生成相同模板的占位 logo。
 
 后续新增：先核对项目源文件、视觉用途及名称；优先用合格 SVG。确认实际使用后写入 `brand/*.json` 并在本表登记，迁移使用方引用，最后刷新画廊与评审页。U 盘原始素材不动。

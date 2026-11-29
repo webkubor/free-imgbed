@@ -1,6 +1,6 @@
 # Image Index
 
-> 快照: 2026-11-28 12:12 UTC ｜ 46 directories, 914 images ｜ 由 tools/index.sh 生成，勿手工编辑
+> 快照: 2026-11-29 04:52 UTC ｜ 45 directories, 913 images ｜ 由 tools/index.sh 生成，勿手工编辑
 
 - [ai-icons/](ai-icons/) — 582 images
 - [ai-orb/](ai-orb/) — 2 images
@@ -8,7 +8,6 @@
 - [blog/](blog/) — 36 images
 - [chat-mood-gen/](chat-mood-gen/) — 7 images
 - [claude-usage-statusline/](claude-usage-statusline/) — 3 images
-- [cortexos-dev/](cortexos-dev/) — 1 images
 - [design/](design/) — 2 images
 - [device-passport/](device-passport/) — 4 images
 - [dsh-env-inspector/](dsh-env-inspector/) — 2 images

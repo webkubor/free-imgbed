@@ -24,7 +24,6 @@ title: 项目 logo 墙
 
 | 组织 | 标识 | 文件 |
 |---|---|---|
-| [cortexos-dev](https://github.com/cortexos-dev) | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/cortexos-dev/logo.svg" width="120" height="120" alt="cortexos-dev logo"> | `cortexos-dev/logo.svg` |
 | [museav-ai](https://github.com/museav-ai) | <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/museav-ai/logo.svg" width="120" height="120" alt="museav-ai logo"> | `museav-ai/logo.svg` |
 | [supercli-site](https://github.com/supercli-site) | <img class="brand-gallery-light" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/supercli/mark-v3.svg" width="120" height="120" alt="supercli-site logo"><img class="brand-gallery-dark" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/supercli/mark-v3-dark.svg" width="120" height="120" alt="supercli-site logo"> | `supercli/mark-v3.svg` |
 | [xianling-music](https://github.com/xianling-music) | <img class="brand-gallery-light" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-light.svg" width="120" height="120" alt="xianling-music logo"><img class="brand-gallery-dark" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-dark.svg" width="120" height="120" alt="xianling-music logo"> | `xianling-music/logo-light.svg` |

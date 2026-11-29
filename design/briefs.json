@@ -107,22 +107,6 @@
       "direction": "表现版本更替与用户选择，保持第三方工具的独立身份。"
     },
     {
-      "id": "cs-mcp",
-      "repo": "https://github.com/webkubor/cs-mcp",
-      "sourceFiles": [
-        "README.md"
-      ],
-      "description": "CS 系统 CortexOS 的 MCP 入口，按能力分组把个人 CLI 工具链接入 AI Agent。",
-      "tone": "连接、编排、清晰",
-      "suggestedColors": [
-        "#4C9A6B",
-        "#2F6F4F",
-        "#111827"
-      ],
-      "assetNote": "本仓尚无确认的独立标识。",
-      "direction": "可从能力网络与入口构思，避免混淆某个子工具或 MCP 官方身份。"
-    },
-    {
       "id": "im-notify-kit",
       "repo": "https://github.com/webkubor/im-notify-kit",
       "sourceFiles": [
