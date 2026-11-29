@@ -1,6 +1,6 @@
 # Image Index
 
-> 快照: 2026-11-29 05:47 UTC ｜ 45 directories, 912 images ｜ 由 tools/index.sh 生成，勿手工编辑
+> 快照: 2026-11-29 06:30 UTC ｜ 46 directories, 914 images ｜ 由 tools/index.sh 生成，勿手工编辑
 
 - [ai-icons/](ai-icons/) — 582 images
 - [ai-orb/](ai-orb/) — 2 images
@@ -24,6 +24,7 @@
 - [logo-brand-designer/](logo-brand-designer/) — 2 images
 - [magpie/](magpie/) — 6 images
 - [meridian/](meridian/) — 2 images
+- [muse-tv/](muse-tv/) — 2 images
 - [museav-ai/](museav-ai/) — 1 images
 - [museav-cli/](museav-cli/) — 5 images
 - [nativecrew/](nativecrew/) — 1 images
