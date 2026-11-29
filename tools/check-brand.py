@@ -78,7 +78,10 @@ def load_manifests(root=ROOT):
         seen.add(d["id"])
         for key in ("name", "rationale"):
             require(isinstance(d[key], str) and bool(d[key].strip()), f"{path.name}: empty {key}")
-        require(isinstance(d["sourceRepo"], str) and re.fullmatch(r"[\w.-]+/[\w.-]+", d["sourceRepo"]), "sourceRepo must be owner/repo")
+        source = d["sourceRepo"]
+        require(isinstance(source, str) and re.fullmatch(
+            r"(?:[\w.-]+/[\w.-]+|https://[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)+)", source
+        ), "sourceRepo must be owner/repo or a public HTTPS origin")
         require(isinstance(d["sourceFiles"], list) and bool(d["sourceFiles"]), "sourceFiles must be a nonempty list")
         for source in d["sourceFiles"]:
             relative_path(source)  # Remote production files need not live in this asset repo.
