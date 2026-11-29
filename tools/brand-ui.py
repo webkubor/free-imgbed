@@ -122,9 +122,15 @@ def load_briefs():
     return data
 
 
+def source_base(repo):
+    return repo if repo.startswith("https://") else "https://github.com/" + repo
+
+
 def source_link(repo, file):
-    base = repo if repo.startswith("https://") else "https://github.com/" + repo
-    return base + ("/-/blob/HEAD/" if "gitlab.com" in base else "/blob/HEAD/") + quote(file, safe="/")
+    base = source_base(repo)
+    host = urlsplit(base).hostname
+    prefix = {"github.com": "/blob/HEAD/", "gitlab.com": "/-/blob/HEAD/"}.get(host, "/")
+    return base + prefix + quote(file, safe="/")
 
 
 def sources(repo, files):
@@ -165,8 +171,9 @@ def review_page(manifests):
         dark = image_data(m["darkAsset"] or m["asset"])
         svg = (ROOT / m["asset"]).read_text()
         dark_svg = (ROOT / m["darkAsset"]).read_text() if m["darkAsset"] else "与浅底版共用同一 SVG。"
+        source_label = '生产来源' if m['sourceRepo'].startswith('https://') else '生产仓库'
         prompt = f'''任务：评审或继续完善 {m['name']} 的版本化品牌标识。
-生产仓库：https://github.com/{m['sourceRepo']}
+{source_label}：{source_base(m['sourceRepo'])}
 生产资料：
 ''' + '\n'.join(source_link(m['sourceRepo'], f) for f in m['sourceFiles']) + f'''
 现役标识：{m['asset']} / {m['darkAsset'] or '共用浅底版'}

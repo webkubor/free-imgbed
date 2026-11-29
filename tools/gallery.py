@@ -25,6 +25,7 @@ def entries(manifests=None):
 def build(site_theme=False):
     manifests = contract.load_manifests()
     organizations = {m['id'] for m in manifests if m.get('kind') == 'organization'}
+    public_sites = {m['id']: m['sourceRepo'] for m in manifests if m['sourceRepo'].startswith('https://')}
     behavior = '随站内主题切换深浅版本' if site_theme else '随系统主题切换深浅版本'
     lines = [START, '', '## 🖼 项目 logo 墙', '',
              f'标识直接读取 R2 图床的固定地址，{behavior}。', '']
@@ -50,7 +51,12 @@ def build(site_theme=False):
         if id_ in organizations:
             organization_rows.append(f'| [{id_}](https://github.com/{id_}) | {image} | `{asset}` |')
         else:
-            project_rows.append(f'| {id_} | {image} | `{asset}` |')
+            project = slug
+            if id_ in public_sites:
+                address = html.escape(public_sites[id_])
+                project = f'[{slug}]({address})'
+                image = f'<a href="{address}">{image}</a>'
+            project_rows.append(f'| {project} | {image} | `{asset}` |')
     if organization_rows:
         heading = '### GitHub 组织 {#github-organizations}' if site_theme else '### GitHub 组织'
         lines.extend([heading, '', '| 组织 | 标识 | 文件 |', '|---|---|---|', *organization_rows, ''])

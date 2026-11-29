@@ -19,6 +19,7 @@
 | facet | `facet/mark-v3.svg` + `facet/mark-v3-dark.svg` | 定稿 |
 | fovea | `fovea/logo.svg` + `fovea/logo-dark.svg` | 项目定稿 |
 | free-imgbed | `free-imgbed/mark-v3.svg` | 定稿 |
+| [GHAM](https://gham.webkubor.online/) | `gham/logo-v1.svg` + `gham/favicon-v1.svg` | 登录页、侧栏与浏览器标签已上线 |
 | harnessweight | `harnessweight/logo.svg` + `harnessweight/logo-dark.svg` | 项目定稿 |
 | jianpu-editor | `xianling-music/logo-light.svg` + `xianling-music/logo-dark.svg` | 复用仙灵音乐组织标识 |
 | kyvault | `kyvault/app-preview.png` | Ky.app 现用图标，透明标志另附 |

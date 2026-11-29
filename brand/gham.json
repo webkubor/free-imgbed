@@ -1,0 +1,20 @@
+{
+  "id": "gham",
+  "name": "GHAM",
+  "sourceRepo": "https://gham.webkubor.online",
+  "sourceFiles": [
+    "logo.svg",
+    "favicon.svg"
+  ],
+  "asset": "gham/logo-v1.svg",
+  "darkAsset": null,
+  "tokens": {
+    "primary": "#C9B6EE",
+    "accent": "#241C32",
+    "onLight": "#C9B6EE",
+    "onDark": "#C9B6EE",
+    "background": "transparent"
+  },
+  "rationale": "斜梁 H 采用烟紫配色。登录页和侧栏使用透明标识，浏览器标签使用带深紫底的同款图形。两个文件均与生产环境逐字节一致。",
+  "status": "ready"
+}
