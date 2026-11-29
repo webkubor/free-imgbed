@@ -1,0 +1,22 @@
+{
+ "id": "muse-tv",
+ "name": "Muse TV",
+ "sourceRepo": "museav-ai/muse-tv",
+ "sourceFiles": [
+  "docs/muse-tv-icon.svg",
+  "apps/reel-studio-wails/frontend/src/index.html",
+  "apps/reel-studio-wails/build/appicon.svg"
+ ],
+ "asset": "muse-tv/mark-v4.svg",
+ "darkAsset": null,
+ "tokens": {
+  "primary": "#AEB4BC",
+  "accent": "#F3F5F7",
+  "onLight": "#AEB4BC",
+  "onDark": "#AEB4BC",
+  "background": "transparent"
+ },
+ "rationale": "卷尾入画沿用卷轴的收尾弧，保留开口与卷尾。磨砂银的 #F3F5F7 与 #D9DDE2 从左上渐过渡至 #AEB4BC 和 #838E9C，呼应现有工作台顶部银白光束。银光署名用于 32 px 工作台侧栏和 26 px 官网页眉。macOS 图标沿用近黑冷光底板；app-preview.png 从正式应用 ICNS 导出。标识在两种背景下使用相同 SVG。",
+ "status": "ready",
+ "subjectSpan": 0.68359375
+}

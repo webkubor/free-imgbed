@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Muse TV 磨砂银">
+  <title>M4 卷尾入画 · 磨砂银</title>
+  <defs>
+    <radialGradient id="top-light" gradientUnits="userSpaceOnUse" cx="96" cy="58" r="169" gradientTransform="matrix(1.14 0 0 1 -13 0)">
+      <stop offset="0" stop-color="#F3F5F7"/>
+      <stop offset="0.36" stop-color="#D9DDE2"/>
+      <stop offset="0.78" stop-color="#AEB4BC"/>
+      <stop offset="1" stop-color="#838E9C"/>
+    </radialGradient>
+  </defs>
+  <path d="M38 89Q38 53 74 53H174Q213 53 213 92V151Q213 190 174 190H113Q78 190 63 207Q52 218 45 203L39 181Q36 171 45 165Q69 148 100 148H151Q170 148 170 129V110Q170 95 155 95H100Q81 95 81 113V127H38Z" fill="url(#top-light)"/>
+</svg>
