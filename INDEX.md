@@ -1,10 +1,10 @@
 # Image Index
 
-> 快照: 2026-11-30 16:58 UTC ｜ 48 directories, 917 images ｜ 由 tools/index.sh 生成，勿手工编辑
+> 快照: 2026-12-03 09:58 UTC ｜ 49 directories, 920 images ｜ 由 tools/index.sh 生成，勿手工编辑
 
 - [ai-icons/](ai-icons/) — 582 images
 - [ai-orb/](ai-orb/) — 2 images
-- [ai-sse-kit/](ai-sse-kit/) — 1 images
+- [ai-sse-kit/](ai-sse-kit/) — 2 images
 - [bank-icons/](bank-icons/) — 31 images
 - [blog/](blog/) — 36 images
 - [chat-mood-gen/](chat-mood-gen/) — 7 images
@@ -13,7 +13,7 @@
 - [device-passport/](device-passport/) — 4 images
 - [dsh-env-inspector/](dsh-env-inspector/) — 2 images
 - [dsh-llm-hub/](dsh-llm-hub/) — 5 images
-- [dsh-museav-assets/](dsh-museav-assets/) — 2 images
+- [dsh-museav-assets/](dsh-museav-assets/) — 3 images
 - [ego-lite-ref/](ego-lite-ref/) — 2 images
 - [facet/](facet/) — 17 images
 - [fovea/](fovea/) — 10 images
@@ -44,6 +44,7 @@
 - [ui-craft/](ui-craft/) — 1 images
 - [video-editor/](video-editor/) — 1 images
 - [vite-plugin-agent-eyes/](vite-plugin-agent-eyes/) — 2 images
+- [vite-plugin-refresh-guard/](vite-plugin-refresh-guard/) — 1 images
 - [voxflow/](voxflow/) — 6 images
 - [wallpaper-generator/](wallpaper-generator/) — 1 images
 - [web-ui/](web-ui/) — 1 images
