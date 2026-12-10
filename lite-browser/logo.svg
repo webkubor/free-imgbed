@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="lite browser">
+  <title>lite browser</title>
+  <defs><linearGradient id="lb-mark" x1="40" y1="44" x2="230" y2="136" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+  <path fill="#312E81" d="M40 44 L80 78 L128 222 L44 100Z"/>
+  <path fill="url(#lb-mark)" d="M40 44 L98 48 L230 136 L78 86Z"/>
+</svg>

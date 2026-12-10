@@ -1,6 +1,6 @@
 # Image Index
 
-> 快照: 2026-12-03 09:58 UTC ｜ 49 directories, 920 images ｜ 由 tools/index.sh 生成，勿手工编辑
+> 快照: 2026-12-10 08:08 UTC ｜ 47 directories, 918 images ｜ 由 tools/index.sh 生成，勿手工编辑
 
 - [ai-icons/](ai-icons/) — 582 images
 - [ai-orb/](ai-orb/) — 2 images
@@ -11,7 +11,6 @@
 - [claude-usage-statusline/](claude-usage-statusline/) — 3 images
 - [design/](design/) — 2 images
 - [device-passport/](device-passport/) — 4 images
-- [dsh-env-inspector/](dsh-env-inspector/) — 2 images
 - [dsh-llm-hub/](dsh-llm-hub/) — 5 images
 - [dsh-museav-assets/](dsh-museav-assets/) — 3 images
 - [ego-lite-ref/](ego-lite-ref/) — 2 images
@@ -22,14 +21,13 @@
 - [harnessweight/](harnessweight/) — 2 images
 - [hypit/](hypit/) — 13 images
 - [kyvault/](kyvault/) — 3 images
-- [lite-browser/](lite-browser/) — 2 images
+- [lite-browser/](lite-browser/) — 3 images
 - [logo-brand-designer/](logo-brand-designer/) — 2 images
 - [magpie/](magpie/) — 6 images
 - [meridian/](meridian/) — 2 images
 - [muse-tv/](muse-tv/) — 2 images
 - [museav-ai/](museav-ai/) — 1 images
 - [museav-cli/](museav-cli/) — 5 images
-- [nativecrew/](nativecrew/) — 1 images
 - [person/](person/) — 16 images
 - [plugins/](plugins/) — 2 images
 - [pr-contributor-skill/](pr-contributor-skill/) — 2 images

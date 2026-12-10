@@ -1,19 +1,24 @@
 {
  "id": "lite-browser",
- "name": "Lite Browser",
+ "name": "lite browser",
  "sourceRepo": "webkubor/lite-browser",
  "sourceFiles": [
-  "README.md"
+  "brand/README.md",
+  "brand/logo.svg",
+  "brand/logo-dark.svg",
+  "desktop/icon.svg",
+  "desktop/src-tauri/icons/icon.icns"
  ],
- "asset": "lite-browser/mark-v3.svg",
- "darkAsset": "lite-browser/mark-v3-dark.svg",
+ "asset": "lite-browser/logo.svg",
+ "darkAsset": "lite-browser/logo-dark.svg",
  "tokens": {
-  "primary": "#3B82F6",
-  "accent": "#0F172A",
-  "onLight": "#0F172A",
-  "onDark": "#F8FAFC",
+  "primary": "#312E81",
+  "accent": "#2563EB",
+  "onLight": "#312E81",
+  "onDark": "#4338CA",
   "background": "transparent"
  },
- "rationale": "本仓尚无确认的独立标识。本版为待设计简报的首次实现：取极简窗格造型（开口边框 + 地址条刻度 + 一个轻量光点），呼应「极致轻量、零常驻」的定位；主色 #3B82F6 取自简报建议色板，深色件 #0F172A 用于浅底，#F8FAFC 用于深底。浅底版 32px 已用 rsvg-convert 渲染目视检查，不宣称满足正文对比度要求。",
- "status": "review"
+ "rationale": "「折刃」：两片直边刀刃在尖顶咬合，短刃靛蓝 #312E81、长刃 #22D3EE→#2563EB 渐变，取轻、快、锋利。2026-12-10 owner 定稿（形态折刃、配色冷锋·靛），透明标志与仓库 brand/ 逐字节一致；app-preview.png 取自桌面安装包 icon.icns 的 256px 图标，Dock 实测显示一致。",
+ "status": "ready",
+ "galleryUrl": "https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/lite-browser/app-preview.png"
 }
