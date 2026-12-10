@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="skds1-t" aria-label="SkillHub 托 · 裸标（深底）">
+  <title id="skds1-t">SkillHub 托 · 裸标（深底）</title>
+
+  <defs><mask id="skds1sk2d-cradle" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path fill="#FFFFFF" d="M28 110A100 100 0 0 0 228 110H192A64 64 0 0 1 64 110Z"/></mask><linearGradient id="skds1sk2d-cradle-g" x1="28" y1="110" x2="228" y2="210" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9FCAEE"/><stop offset="1" stop-color="#7BB3E2"/></linearGradient><mask id="skds1sk2d-block" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round" d="M103.24 52.78L169.22 69.24L152.76 135.22L86.78 118.76Z"/></mask><linearGradient id="skds1sk2d-block-g" x1="80" y1="46" x2="176" y2="142" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#C6BCEB"/><stop offset="1" stop-color="#AFA0DE"/></linearGradient></defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#skds1sk2d-cradle-g)" mask="url(#skds1sk2d-cradle)"/><rect x="0" y="0" width="256" height="256" fill="url(#skds1sk2d-block-g)" mask="url(#skds1sk2d-block)"/>
+
+</svg>
