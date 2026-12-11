@@ -9,8 +9,8 @@
   "desktop/brand/mark.svg",
   "desktop/brand/mark-dark.svg"
  ],
- "asset": "kyvault/logo.svg",
- "darkAsset": "kyvault/logo-dark.svg",
+ "asset": "projects/kyvault/logo.svg",
+ "darkAsset": "projects/kyvault/logo-dark.svg",
  "tokens": {
   "primary": "#66F0B5",
   "accent": "#080D10",
@@ -20,5 +20,5 @@
  },
  "rationale": "Ky.app 使用炭黑底板和薄荷绿钥匙齿形 K。图床的 app-preview.png 与 Ky.app 0.2.7 安装包内的 256px 图标逐像素一致。两份透明标志仅供品牌素材使用，应用展示以打包图标为准。",
  "status": "ready",
- "galleryUrl": "https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/kyvault/app-preview.png"
+ "galleryUrl": "https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/kyvault/app-preview.png"
 }

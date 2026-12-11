@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { withBase } from 'vitepress'
-import pack from '../../social-icons/pack-v3.json'
+import pack from '../../icons/social/pack-v3.json'
 
 type Icon = {
   name: string
@@ -12,7 +12,7 @@ type Icon = {
   darkPreview?: boolean
 }
 type Style = 'brand' | 'mono'
-const iconBase = 'https://imgbed.webkubor.online/social-icons/'
+const iconBase = 'https://imgbed.webkubor.online/icons/social/'
 const download = withBase(`/downloads/social-icons-v${pack.version}.zip`)
 const style = ref<Style>('brand')
 const copyStatus = ref('')

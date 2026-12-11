@@ -6,8 +6,8 @@
   "README.md",
   "docs/brand/icon.svg"
  ],
- "asset": "facet/mark-v3.svg",
- "darkAsset": "facet/mark-v3-dark.svg",
+ "asset": "projects/facet/mark-v3.svg",
+ "darkAsset": "projects/facet/mark-v3-dark.svg",
  "tokens": {
   "primary": "#0F766E",
   "accent": "#F59E0B",

@@ -1,9 +1,9 @@
 import { readFile } from 'node:fs/promises'
 import { expect, test, type Page } from '@playwright/test'
-import pack from '../../social-icons/pack-v3.json' with { type: 'json' }
+import pack from '../../icons/social/pack-v3.json' with { type: 'json' }
 
 const guide = '/guide/social-icons.html'
-const iconBase = 'https://imgbed.webkubor.online/social-icons/'
+const iconBase = 'https://imgbed.webkubor.online/icons/social/'
 const zip = `/downloads/social-icons-v${pack.version}.zip`
 const total = pack.groups.flatMap(group => group.icons).length
 

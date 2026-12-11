@@ -19,10 +19,15 @@ logo / banner / OG 图 / 演示 GIF+MP4 / 宣传截图，GitHub raw + jsDelivr �
 
 ## 目录约定
 
-- 推广素材进顶层 `<项目名>/`；确认归属和展示用途的正式标识才用 `logo.*` 命名。banner、截图、favicon 不冒充 logo；现役外链保留。品牌来源及待设计项见 [BRAND-ASSETS.md](BRAND-ASSETS.md)，巡检用 `python3 tools/audit-brand.py`。
-- 临时图进 `temp/YYYY-MM/`；`blog/projects/…` 等历史路径只读保留
+按类型分区，详见 [docs/guide/structure.md](docs/guide/structure.md)，由 `tools/check-layout.sh` 在 add.sh、imgbed push 与 CI 强制：
+
+- 第三方品牌图标进 `icons/<分类>/`（social / ai / bank）；自有项目推广素材进 `projects/<项目名>/`。
+- 确认归属和展示用途的正式标识才用 `logo.*` 命名。banner、截图、favicon 不冒充 logo。品牌来源及待设计项见 [BRAND-ASSETS.md](BRAND-ASSETS.md)，巡检用 `python3 tools/audit-brand.py`。
+- 博客配图 `blog/`，个人照片 `person/`，临时图 `temp/YYYY-MM/`。
 - 引用片段抄 [TEMPLATES.md](TEMPLATES.md)
 
 ## 历史
+
+2026-12-11 顶层平铺的 50 多个目录按类型归入 `icons/` 与 `projects/`，本机各使用方链接同步改写；旧路径外链失效。
 
 2026-10-27 已按 U 盘 MD5 比对清除 541 张重复图（443MB），旧「只进不出」政策废止，以 README 为准。

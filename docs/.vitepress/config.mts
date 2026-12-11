@@ -4,7 +4,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: 'free-imgbed',
   description: '开箱即用的 GitHub 免费图床：一个仓库就是一台图床',
-  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/free-imgbed/mark-v3.svg' }]],
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/free-imgbed/mark-v3.svg' }]],
   sitemap: { hostname: 'https://imgbed.webkubor.online' },
   transformPageData(pageData) {
     const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '.html')
@@ -12,7 +12,7 @@ export default defineConfig({
     pageData.frontmatter.head.push(['link', { rel: 'canonical', href: `https://imgbed.webkubor.online/${path}` }])
   },
   themeConfig: {
-    logo: 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/free-imgbed/mark-v3.svg',
+    logo: 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/free-imgbed/mark-v3.svg',
     siteTitle: 'free-imgbed',
     nav: [
       { text: '指南', link: '/guide/getting-started' },

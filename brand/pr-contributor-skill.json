@@ -5,8 +5,8 @@
  "sourceFiles": [
   "README.md"
  ],
- "asset": "pr-contributor-skill/mark-v3.svg",
- "darkAsset": "pr-contributor-skill/mark-v3-dark.svg",
+ "asset": "projects/pr-contributor-skill/mark-v3.svg",
+ "darkAsset": "projects/pr-contributor-skill/mark-v3-dark.svg",
  "tokens": {
   "primary": "#0F766E",
   "accent": "#111827",

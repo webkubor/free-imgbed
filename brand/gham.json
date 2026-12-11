@@ -6,7 +6,7 @@
     "logo.svg",
     "favicon.svg"
   ],
-  "asset": "gham/logo-v1.svg",
+  "asset": "projects/gham/logo-v1.svg",
   "darkAsset": null,
   "tokens": {
     "primary": "#C9B6EE",

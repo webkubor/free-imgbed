@@ -102,22 +102,22 @@ def load_manifests(root=ROOT):
                 require(t["onLight"].lower() == t["onDark"].lower(), "null darkAsset needs identical theme foregrounds")
                 continue
             p = local_asset(d[key])
-            require(p.suffix == ".svg" and PurePosixPath(d[key]).parts[0] == asset_dir, "new SVG must be in its project directory")
+            require(p.suffix == ".svg" and PurePosixPath(d[key]).parent.as_posix() == f"projects/{asset_dir}", "new SVG must be in projects/<dir>/")
         require(d["darkAsset"] != d["asset"], "use null for a shared theme asset")
         allowed = {d["asset"], d["darkAsset"]}
         transition = d.get("transitionAssets", [])
         require(isinstance(transition, list), "transitionAssets must be a list")
         for asset in transition:
             p = local_asset(asset)
-            require(p.suffix == ".svg" and PurePosixPath(asset).parts[0] == asset_dir,
-                    "transition SVG must be in its project directory")
+            require(p.suffix == ".svg" and PurePosixPath(asset).parent.as_posix() == f"projects/{asset_dir}",
+                    "transition SVG must be in projects/<dir>/")
             require(asset not in allowed, "duplicate transition SVG")
             allowed.add(asset)
         if "subjectSpan" in d:
             span = d["subjectSpan"]
             require(type(span) in (float, int) and 0.60 <= span <= 0.85,
                     "subjectSpan must be a fraction between 0.60 and 0.85")
-        for candidate in (root / asset_dir).iterdir():
+        for candidate in (root / "projects" / asset_dir).iterdir():
             if (candidate.is_file() and candidate.suffix.lower() in {".svg", ".png", ".webp"}
                     and re.search(r"(?:^|[-_])(?:logo|mark|icon)(?:[-_.]|$)", candidate.stem, re.I)
                     and candidate.relative_to(root).as_posix() not in allowed):

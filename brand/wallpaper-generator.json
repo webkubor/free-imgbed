@@ -7,7 +7,7 @@
   "public/logo.svg",
   "DESIGN.md"
  ],
- "asset": "wallpaper-generator/mark-v4.svg",
+ "asset": "projects/wallpaper-generator/mark-v4.svg",
  "darkAsset": null,
  "tokens": {
   "primary": "#A3EA85",

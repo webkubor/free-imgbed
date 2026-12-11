@@ -6,8 +6,8 @@
   "README.md",
   "assets/logo.svg"
  ],
- "asset": "device-passport/mark-v3.svg",
- "darkAsset": "device-passport/mark-v3-dark.svg",
+ "asset": "projects/device-passport/mark-v3.svg",
+ "darkAsset": "projects/device-passport/mark-v3-dark.svg",
  "tokens": {
   "primary": "#047857",
   "accent": "#34D399",

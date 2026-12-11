@@ -3,6 +3,7 @@
 #   1) 尺寸红线：图片 ≤ 2MB，视频 ≤ 10MB（jsDelivr 上限 20MB，留余量）
 #   2) 重复检测：全仓 MD5 相同的文件即失败（防 brand/concert 式互相拷贝复发）
 #   3) INDEX 新鲜度：与实际目录比对，过期即失败
+#   4) 目录分类：tools/check-layout.sh
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
@@ -17,6 +18,9 @@ size() { wc -c < "$1" | tr -d ' '; }
 
 fail=0
 tmp=$(mktemp); trap 'rm -f "$tmp"' EXIT
+
+echo "== 目录分类 =="
+tools/check-layout.sh || fail=1
 
 echo "== 尺寸红线 =="
 n_assets=0

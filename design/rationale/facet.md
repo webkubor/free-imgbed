@@ -14,8 +14,8 @@
 
 ## 交付路径
 
-- 浅底 SVG：`facet/mark-v3.svg`
-- 深底 SVG：`facet/mark-v3-dark.svg`
+- 浅底 SVG：`projects/facet/mark-v3.svg`
+- 深底 SVG：`projects/facet/mark-v3-dark.svg`
 - token：`brand/facet.json`
 - 本说明：`design/rationale/facet.md`
 

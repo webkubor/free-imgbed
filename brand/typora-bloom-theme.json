@@ -6,8 +6,8 @@
   "README.md"
  ],
  "dir": "typora-Bloom-theme",
- "asset": "typora-Bloom-theme/mark-v3.svg",
- "darkAsset": "typora-Bloom-theme/mark-v3-dark.svg",
+ "asset": "projects/typora-Bloom-theme/mark-v3.svg",
+ "darkAsset": "projects/typora-Bloom-theme/mark-v3-dark.svg",
  "tokens": {
   "primary": "#EC4899",
   "accent": "#1F2937",

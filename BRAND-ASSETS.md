@@ -6,31 +6,31 @@
 
 | 组织 | 现役标识 |
 |---|---|
-| [museav-ai](https://github.com/museav-ai) | `museav-ai/logo.svg` |
-| [supercli-site](https://github.com/supercli-site) | `supercli/mark-v3.svg` + `supercli/mark-v3-dark.svg` |
-| [xianling-music](https://github.com/xianling-music) | `xianling-music/logo-light.svg` + `xianling-music/logo-dark.svg` |
+| [museav-ai](https://github.com/museav-ai) | `projects/museav-ai/logo.svg` |
+| [supercli-site](https://github.com/supercli-site) | `projects/supercli/mark-v3.svg` + `projects/supercli/mark-v3-dark.svg` |
+| [xianling-music](https://github.com/xianling-music) | `projects/xianling-music/logo-light.svg` + `projects/xianling-music/logo-dark.svg` |
 
 ## 项目标识
 
 | 项目 | 现役标识 | 状态 |
 |---|---|---|
-| chat-mood-gen | `chat-mood-gen/mark-v4.svg` + `chat-mood-gen/mark-v4-dark.svg` | 青潮渐变，项目已实装 |
-| claude-usage-statusline | `claude-usage-statusline/mark-v3.svg` + `claude-usage-statusline/mark-v3-dark.svg` | 定稿 |
-| facet | `facet/mark-v3.svg` + `facet/mark-v3-dark.svg` | 定稿 |
-| fovea | `fovea/logo.svg` + `fovea/logo-dark.svg` | 项目定稿 |
-| free-imgbed | `free-imgbed/mark-v3.svg` | 定稿 |
-| [GHAM](https://gham.webkubor.online/) | `gham/logo-v1.svg` + `gham/favicon-v1.svg` | 登录页、侧栏与浏览器标签已上线 |
-| harnessweight | `harnessweight/logo.svg` + `harnessweight/logo-dark.svg` | 项目定稿 |
-| jianpu-editor | `xianling-music/logo-light.svg` + `xianling-music/logo-dark.svg` | 复用仙灵音乐组织标识 |
-| kyvault | `kyvault/app-preview.png` | Ky.app 现用图标，透明标志另附 |
-| muse-tv | `muse-tv/mark-v4.svg` | S2 银光署名，macOS 图标另附 |
+| chat-mood-gen | `projects/chat-mood-gen/mark-v4.svg` + `projects/chat-mood-gen/mark-v4-dark.svg` | 青潮渐变，项目已实装 |
+| claude-usage-statusline | `projects/claude-usage-statusline/mark-v3.svg` + `projects/claude-usage-statusline/mark-v3-dark.svg` | 定稿 |
+| facet | `projects/facet/mark-v3.svg` + `projects/facet/mark-v3-dark.svg` | 定稿 |
+| fovea | `projects/fovea/logo.svg` + `projects/fovea/logo-dark.svg` | 项目定稿 |
+| free-imgbed | `projects/free-imgbed/mark-v3.svg` | 定稿 |
+| [GHAM](https://gham.webkubor.online/) | `projects/gham/logo-v1.svg` + `projects/gham/favicon-v1.svg` | 登录页、侧栏与浏览器标签已上线 |
+| harnessweight | `projects/harnessweight/logo.svg` + `projects/harnessweight/logo-dark.svg` | 项目定稿 |
+| jianpu-editor | `projects/xianling-music/logo-light.svg` + `projects/xianling-music/logo-dark.svg` | 复用仙灵音乐组织标识 |
+| kyvault | `projects/kyvault/app-preview.png` | Ky.app 现用图标，透明标志另附 |
+| muse-tv | `projects/muse-tv/mark-v4.svg` | S2 银光署名，macOS 图标另附 |
 | nativecrew | `nativecrew/logo.svg` | 项目定稿 |
-| scorecard | `scorecard/mark-v4.svg` | S2 品牌署名，深浅底共用 |
-| supercli | `supercli/mark-v3.svg` + `supercli/mark-v3-dark.svg` | 定稿 |
-| vite-plugin-agent-eyes | `vite-plugin-agent-eyes/mark-v3.svg` + `vite-plugin-agent-eyes/mark-v3-dark.svg` | 定稿 |
-| voxflow | `voxflow/mark-v3.svg` + `voxflow/mark-v3-dark.svg` | 定稿 |
-| wallpaper-generator | `wallpaper-generator/mark-v4.svg` | 青柚绿定稿，搭配深色底 |
-| xiaobai-kanban | `xiaobai-kanban/logo.svg` + `xiaobai-kanban/logo-dark.svg` | 网站导航现用标识 |
+| scorecard | `projects/scorecard/mark-v4.svg` | S2 品牌署名，深浅底共用 |
+| supercli | `projects/supercli/mark-v3.svg` + `projects/supercli/mark-v3-dark.svg` | 定稿 |
+| vite-plugin-agent-eyes | `projects/vite-plugin-agent-eyes/mark-v3.svg` + `projects/vite-plugin-agent-eyes/mark-v3-dark.svg` | 定稿 |
+| voxflow | `projects/voxflow/mark-v3.svg` + `projects/voxflow/mark-v3-dark.svg` | 定稿 |
+| wallpaper-generator | `projects/wallpaper-generator/mark-v4.svg` | 青柚绿定稿，搭配深色底 |
+| xiaobai-kanban | `projects/xiaobai-kanban/logo.svg` + `projects/xiaobai-kanban/logo-dark.svg` | 网站导航现用标识 |
 
 ## 版本策略
 

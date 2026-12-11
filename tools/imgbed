@@ -41,7 +41,7 @@ case "$cmd" in
     mkdir -p "$CONF_DIR"
     printf 'REPO=%s\n' "$DIR" > "$CONF"
     echo "✓ 已登记图床仓库: $DIR"
-    echo "  下一步任意目录: imgbed push 图片.png 项目目录/"
+    echo "  下一步任意目录: imgbed push 图片.png projects/<项目>/   （第三方图标用 icons/<分类>/）"
     echo "  用自己 fork 的仓库: imgbed init git@github.com:<你>/<你的仓>.git <目录>"
     ;;
   push)
@@ -60,6 +60,10 @@ case "$cmd" in
     DEST=$(echo "$OUT" | grep -oE '^✓ [^ ]+' | head -1 | sed 's/^✓ //')
     git add -- "$DEST" INDEX.md
     git diff --cached --quiet && die "没有可提交的变更（同名文件已存在？）"
+    if ! tools/check.sh >/dev/null; then
+      git rm -q --cached -- "$DEST" && rm -f -- "$DEST"; git checkout -q -- INDEX.md
+      die "提交前检查未通过，已撤回 $DEST（跑 tools/check.sh 看原因：重复素材或落点不合法）"
+    fi
     git commit -q -m "upload: ${ARGS[1]:-temp}/${NAME}（via imgbed CLI）"
     if [ "$NO_PUSH" = 1 ]; then
       echo "↳ --no-push：已提交到本地，未推送。链接推送后生效。"

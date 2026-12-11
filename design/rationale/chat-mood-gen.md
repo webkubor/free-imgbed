@@ -4,4 +4,4 @@
 - **配色**。两块共享一条渐变。浅底由深蓝过渡到绿，深底用较明亮的青蓝和青绿。对比度取不透明像素最低值，在评审浅底为 5.10:1，在产品深底为 8.33:1。24 px 和 32 px 渲染保持两个形块分开。
 - **应用**。编辑器在 #2C3639 上使用深版。浏览器标签页支持浅版与深版，PWA 安装图标在产品深底上使用同一图形。
 - **实装验收**。2026-11-28 用 Chromium 在 1440 px 和 390 px 宽度打开生产站，核对编辑器、标签页资源和安装清单。生产构建为 `789603f`。
-- **交付**。`chat-mood-gen/mark-v4.svg`、`chat-mood-gen/mark-v4-dark.svg`。 [生产站](https://wechat.webkubor.online/)
+- **交付**。`projects/chat-mood-gen/mark-v4.svg`、`projects/chat-mood-gen/mark-v4-dark.svg`。 [生产站](https://wechat.webkubor.online/)

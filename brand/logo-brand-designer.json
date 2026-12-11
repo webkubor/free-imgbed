@@ -5,8 +5,8 @@
  "sourceFiles": [
   "README.md"
  ],
- "asset": "logo-brand-designer/mark-v3.svg",
- "darkAsset": "logo-brand-designer/mark-v3-dark.svg",
+ "asset": "projects/logo-brand-designer/mark-v3.svg",
+ "darkAsset": "projects/logo-brand-designer/mark-v3-dark.svg",
  "tokens": {
   "primary": "#6366F1",
   "accent": "#1E293B",

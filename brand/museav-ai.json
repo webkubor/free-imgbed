@@ -6,7 +6,7 @@
   "profile/README.md",
   "profile/logo.svg"
  ],
- "asset": "museav-ai/logo.svg",
+ "asset": "projects/museav-ai/logo.svg",
  "darkAsset": null,
  "tokens": {
   "primary": "#FF8150",

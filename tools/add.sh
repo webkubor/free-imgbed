@@ -7,7 +7,7 @@
 #   透明 PNG → 无损 WebP/AVIF（alpha 逐位保留）
 #   不透明 png/jpg → 有损 WebP q80 -mt -sharp_yuv（图形边缘锐化）
 #   og.* / -k → 原格式内优化（oxipng/optipng 无损；pngquant 有损量化兜底，alpha 保留）
-# 推广素材建议落 <项目名>/，命名 logo.* banner.* og.* demo.gif + demo.mp4 shot-*.png
+# 落点按类型：icons/<分类>/ 或 projects/<项目>/（tools/check-layout.sh 拦截），命名 logo.* banner.* og.* demo.gif + demo.mp4 shot-*.png
 set -euo pipefail
 
 IMG_MAX=$((2 * 1024 * 1024))
@@ -28,7 +28,7 @@ for a in "$@"; do
     *) ARGS+=("$a") ;;
   esac
 done
-[ ${#ARGS[@]} -ge 1 ] || die "用法: tools/add.sh [-k] [--avif] <图片|视频> [目标目录]（默认 temp/YYYY-MM/，推广素材建议 <项目名>/）"
+[ ${#ARGS[@]} -ge 1 ] || die "用法: tools/add.sh [-k] [--avif] <图片|视频> [目标目录]（默认 temp/YYYY-MM/；项目素材 projects/<项目>/，第三方图标 icons/<分类>/）"
 SRC=${ARGS[0]}
 DEST_DIR=${ARGS[1]:-"temp/$(date +%Y-%m)"}
 DEST_DIR=${DEST_DIR%/}
@@ -36,6 +36,8 @@ DEST_DIR=${DEST_DIR%/}
 
 REPO_ROOT=$(git rev-parse --show-toplevel 2>/dev/null) || die "请在仓库内运行"
 cd "$REPO_ROOT"
+
+tools/check-layout.sh --dest "$DEST_DIR" || exit 1
 
 BASE=${SRC##*/}
 NAME="${BASE%.*}"; EXT="${BASE##*.}"

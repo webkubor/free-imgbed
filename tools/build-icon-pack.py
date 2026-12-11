@@ -7,7 +7,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 
 ROOT = Path(__file__).resolve().parent.parent
-ASSETS = ROOT / "social-icons"
+ASSETS = ROOT / "icons" / "social"
 NOTES = ["pack.json", "NOTICE.md", "LICENSE-simple-icons.md", "DISCLAIMER-simple-icons.md"]
 COLOR_NOTES = [*NOTES, "pack-v2.json", "BRAND-COLORS.md"]
 

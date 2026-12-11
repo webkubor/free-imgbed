@@ -4,9 +4,9 @@
  "sourceRepo": "webkubor/free-imgbed",
  "sourceFiles": [
   "README.md",
-  "free-imgbed/mark-v3.svg"
+  "projects/free-imgbed/mark-v3.svg"
  ],
- "asset": "free-imgbed/mark-v3.svg",
+ "asset": "projects/free-imgbed/mark-v3.svg",
  "darkAsset": null,
  "tokens": {
   "primary": "#C3483D",

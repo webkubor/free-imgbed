@@ -8,8 +8,8 @@
   "docs/logo-light.svg",
   "docs/style.css"
  ],
- "asset": "reel-kit/mark-v3.svg",
- "darkAsset": "reel-kit/mark-v3-dark.svg",
+ "asset": "projects/reel-kit/mark-v3.svg",
+ "darkAsset": "projects/reel-kit/mark-v3-dark.svg",
  "tokens": {
   "primary": "#CC584D",
   "accent": "#E6A5A0",

@@ -14,4 +14,4 @@ import SocialIconPack from './SocialIconPack.vue'
 
 ## 来源与使用
 
-国内平台图标选自 Simple Icons、平台官网、应用商店和标注来源的公开素材。官网图标保留原有颜色，缺少 SVG 时提供 PNG。[查看国内平台来源](https://github.com/webkubor/free-imgbed/blob/main/social-icons/DOMESTIC-SOURCES.md) · [品牌色说明](https://github.com/webkubor/free-imgbed/blob/main/social-icons/BRAND-COLORS.md)
+国内平台图标选自 Simple Icons、平台官网、应用商店和标注来源的公开素材。官网图标保留原有颜色，缺少 SVG 时提供 PNG。[查看国内平台来源](https://github.com/webkubor/free-imgbed/blob/main/icons/social/DOMESTIC-SOURCES.md) · [品牌色说明](https://github.com/webkubor/free-imgbed/blob/main/icons/social/BRAND-COLORS.md)

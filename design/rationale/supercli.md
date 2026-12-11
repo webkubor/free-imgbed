@@ -10,12 +10,12 @@
 
 ## 小尺寸与主题使用
 
-透明画布、无字形字体依赖；32px 预览中折返 S 仍是主体，短横光标保留约 1.5px 的可见厚度。浅底加载 `supercli/mark-v3.svg`，深底加载 `supercli/mark-v3-dark.svg`。浅色几何在白底对比度约 10.69:1，深色几何在 #0D1117 上约 16.73:1。
+透明画布、无字形字体依赖；32px 预览中折返 S 仍是主体，短横光标保留约 1.5px 的可见厚度。浅底加载 `projects/supercli/mark-v3.svg`，深底加载 `projects/supercli/mark-v3-dark.svg`。浅色几何在白底对比度约 10.69:1，深色几何在 #0D1117 上约 16.73:1。
 
 ## 交付路径
 
-- 浅底 SVG：`supercli/mark-v3.svg`
-- 深底 SVG：`supercli/mark-v3-dark.svg`
+- 浅底 SVG：`projects/supercli/mark-v3.svg`
+- 深底 SVG：`projects/supercli/mark-v3-dark.svg`
 - token：`brand/supercli.json`
 - 本说明：`design/rationale/supercli.md`
 

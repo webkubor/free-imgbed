@@ -6,8 +6,8 @@
   "README.md",
   "website/.vitepress/config.ts"
  ],
- "asset": "vite-plugin-agent-eyes/mark-v3.svg",
- "darkAsset": "vite-plugin-agent-eyes/mark-v3-dark.svg",
+ "asset": "projects/vite-plugin-agent-eyes/mark-v3.svg",
+ "darkAsset": "projects/vite-plugin-agent-eyes/mark-v3-dark.svg",
  "tokens": {
   "primary": "#39D353",
   "accent": "#178A35",

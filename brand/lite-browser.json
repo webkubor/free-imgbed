@@ -9,8 +9,8 @@
   "desktop/icon.svg",
   "desktop/src-tauri/icons/icon.icns"
  ],
- "asset": "lite-browser/logo.svg",
- "darkAsset": "lite-browser/logo-dark.svg",
+ "asset": "projects/lite-browser/logo.svg",
+ "darkAsset": "projects/lite-browser/logo-dark.svg",
  "tokens": {
   "primary": "#312E81",
   "accent": "#2563EB",
@@ -20,5 +20,5 @@
  },
  "rationale": "「折刃」：两片直边刀刃在尖顶咬合，短刃靛蓝 #312E81、长刃 #22D3EE→#2563EB 渐变，取轻、快、锋利。2026-12-10 owner 定稿（形态折刃、配色冷锋·靛），透明标志与仓库 brand/ 逐字节一致；app-preview.png 取自桌面安装包 icon.icns 的 256px 图标，Dock 实测显示一致。",
  "status": "ready",
- "galleryUrl": "https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/lite-browser/app-preview.png"
+ "galleryUrl": "https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/lite-browser/app-preview.png"
 }

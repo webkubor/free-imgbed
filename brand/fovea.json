@@ -7,8 +7,8 @@
   "brand/assets/mark.svg",
   "brand/assets/mark-dark.svg"
  ],
- "asset": "fovea/logo.svg",
- "darkAsset": "fovea/logo-dark.svg",
+ "asset": "projects/fovea/logo.svg",
+ "darkAsset": "projects/fovea/logo-dark.svg",
  "tokens": {
   "primary": "#00F0FF",
   "accent": "#7C5CFF",

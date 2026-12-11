@@ -23,7 +23,7 @@
 例如 Claude Code 的 GitHub raw 地址如下。
 
 ```text
-https://raw.githubusercontent.com/webkubor/free-imgbed/main/ai-icons/modelgo-agents-v3.3.0/claude-code.svg
+https://raw.githubusercontent.com/webkubor/free-imgbed/main/icons/ai/modelgo-agents-v3.3.0/claude-code.svg
 ```
 
 `mono` 沿用上游变体名。其中使用 `currentColor` 的部分在内联 SVG 后会跟随文字颜色，通过 `<img>` 加载时通常显示为黑色。需要整体随宿主文字颜色变化时，可将 SVG 作为 CSS mask 使用。部分 mono 图标带有固定填色，彩色图标也沿用来源填色与比例。

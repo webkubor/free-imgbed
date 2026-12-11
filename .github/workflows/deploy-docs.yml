@@ -6,7 +6,8 @@ on:
   pull_request:
     paths:
       - 'docs/**'
-      - 'social-icons/**'
+      - 'icons/**'
+      - 'projects/**'
       - 'tools/**'
       - '.github/workflows/deploy-docs.yml'
   workflow_dispatch:

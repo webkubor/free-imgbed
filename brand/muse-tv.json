@@ -7,7 +7,7 @@
   "apps/reel-studio-wails/frontend/src/index.html",
   "apps/reel-studio-wails/build/appicon.svg"
  ],
- "asset": "muse-tv/mark-v4.svg",
+ "asset": "projects/muse-tv/mark-v4.svg",
  "darkAsset": null,
  "tokens": {
   "primary": "#AEB4BC",

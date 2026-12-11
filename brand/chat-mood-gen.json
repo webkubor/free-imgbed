@@ -8,8 +8,8 @@
   "src/views/GeneratorView.vue",
   "vite.config.ts"
  ],
- "asset": "chat-mood-gen/mark-v4.svg",
- "darkAsset": "chat-mood-gen/mark-v4-dark.svg",
+ "asset": "projects/chat-mood-gen/mark-v4.svg",
+ "darkAsset": "projects/chat-mood-gen/mark-v4-dark.svg",
  "tokens": {
   "primary": "#227567",
   "accent": "#CDEAA0",

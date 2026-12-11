@@ -6,7 +6,7 @@
 
 ## 配色依据
 
-现役 `free-imgbed/logo.svg` 使用 `#FF6F61` 与 `#FF9F45`；未提交的 `free-imgbed/logo-v2.svg` 也使用同一组色值。本次为实色填充路径新定较深珊瑚红 `#C3483D`，以便在浅色页面上获得清晰边缘；橙色仍来自这两份已有素材，只作为太阳与图像内容的辅助色。`onLight`、`onDark` 均为 `#C3483D`，实际对比度约为白底 4.87:1、#0D1117 深底 3.89:1；本图只作为较大装饰性图形使用，细小文字不应直接复用这些颜色。
+现役 `projects/free-imgbed/logo.svg` 使用 `#FF6F61` 与 `#FF9F45`；未提交的 `projects/free-imgbed/logo-v2.svg` 也使用同一组色值。本次为实色填充路径新定较深珊瑚红 `#C3483D`，以便在浅色页面上获得清晰边缘；橙色仍来自这两份已有素材，只作为太阳与图像内容的辅助色。`onLight`、`onDark` 均为 `#C3483D`，实际对比度约为白底 4.87:1、#0D1117 深底 3.89:1；本图只作为较大装饰性图形使用，细小文字不应直接复用这些颜色。
 
 ## 小尺寸与主题使用
 
@@ -14,7 +14,7 @@
 
 ## 交付路径
 
-- SVG：`free-imgbed/mark-v3.svg`
+- SVG：`projects/free-imgbed/mark-v3.svg`
 - token：`brand/free-imgbed.json`
 - 本说明：`design/rationale/free-imgbed.md`
 

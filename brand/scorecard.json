@@ -8,7 +8,7 @@
   "src/components/Scorecard.vue",
   "server/index.js"
  ],
- "asset": "scorecard/mark-v4.svg",
+ "asset": "projects/scorecard/mark-v4.svg",
  "darkAsset": null,
  "tokens": {
   "primary": "#FFE347",

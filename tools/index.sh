@@ -6,7 +6,8 @@ cd "$(git rev-parse --show-toplevel)"
 EXTS='avif|png|jpg|jpeg|webp|gif|svg|bmp|mp4|mov|webm'
 tmp=$(mktemp); trap 'rm -f "$tmp.body" "$tmp.out"' EXIT
 total=0; dirs=0
-for d in */; do
+# icons/ 与 projects/ 按下一级列出，其余目录按顶层列出
+for d in $(for t in */; do case "$t" in icons/|projects/) printf '%s\n' "$t"*/ ;; *) printf '%s\n' "$t" ;; esac; done); do
   n=$(find "$d" -type f -not -path '*/node_modules/*' -not -path '*/.vitepress/*' -not -path '*/public/design/*' | grep -icE "\.($EXTS)$" || true)
   if [ "$n" -gt 0 ]; then
     echo "- [${d%/}/](${d%/}/) — $n images"

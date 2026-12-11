@@ -7,8 +7,8 @@
   "brand/assets/lens.svg",
   "brand/assets/lens-dark.svg"
  ],
- "asset": "harnessweight/logo.svg",
- "darkAsset": "harnessweight/logo-dark.svg",
+ "asset": "projects/harnessweight/logo.svg",
+ "darkAsset": "projects/harnessweight/logo-dark.svg",
  "tokens": {
   "primary": "#17A9A2",
   "accent": "#F26B1D",

@@ -6,4 +6,4 @@
 
 顶栏标志框为 18 px。报告用 26 px，1200×630 的分享图用 80 px，与 SCORECARD 字标组合。报告得分与雷达图保留原有视觉层级。
 
-图床路径为 `scorecard/mark-v4.svg`。与项目 `src/assets/scorecard-logo.svg` 逐字节一致。
+图床路径为 `projects/scorecard/mark-v4.svg`。与项目 `src/assets/scorecard-logo.svg` 逐字节一致。

@@ -7,8 +7,8 @@
   "assets/logo-light.svg",
   "assets/logo-dark.svg"
  ],
- "asset": "xianling-music/logo-light.svg",
- "darkAsset": "xianling-music/logo-dark.svg",
+ "asset": "projects/xianling-music/logo-light.svg",
+ "darkAsset": "projects/xianling-music/logo-dark.svg",
  "tokens": {
   "primary": "#7656E4",
   "accent": "#9D7BE3",

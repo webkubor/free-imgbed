@@ -7,8 +7,8 @@
   "docs/images/logo.png",
   "lib/client.js"
  ],
- "asset": "dsh-llm-hub/mark-v3.svg",
- "darkAsset": "dsh-llm-hub/mark-v3-dark.svg",
+ "asset": "projects/dsh-llm-hub/mark-v3.svg",
+ "darkAsset": "projects/dsh-llm-hub/mark-v3-dark.svg",
  "tokens": {
   "primary": "#287A43",
   "accent": "#4C7EF3",

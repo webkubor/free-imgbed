@@ -7,8 +7,8 @@
   "public/favicon.svg",
   "public/favicon-dark.svg"
  ],
- "asset": "xiaobai-kanban/logo.svg",
- "darkAsset": "xiaobai-kanban/logo-dark.svg",
+ "asset": "projects/xiaobai-kanban/logo.svg",
+ "darkAsset": "projects/xiaobai-kanban/logo-dark.svg",
  "tokens": {
   "primary": "#F5821F",
   "accent": "#D9690B",
