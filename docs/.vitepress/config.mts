@@ -54,6 +54,7 @@ export default defineConfig({
       }
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/webkubor/free-imgbed' }],
+    footer: { message: '<a href="https://webkubor.online/feedback?project=free-imgbed">反馈</a>' },
     outline: { level: [2, 3], label: '本页目录' },
     docFooter: { prev: '上一篇', next: '下一篇' },
     lastUpdated: { text: '最后更新' },
