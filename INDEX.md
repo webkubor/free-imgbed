@@ -1,6 +1,6 @@
 # Image Index
 
-> 快照: 2026-12-30 03:50 UTC ｜ 50 directories, 922 images ｜ 由 tools/index.sh 生成，勿手工编辑
+> 快照: 2026-12-30 03:54 UTC ｜ 50 directories, 921 images ｜ 由 tools/index.sh 生成，勿手工编辑
 
 - [blog/](blog/) — 36 images
 - [design/](design/) — 2 images
@@ -51,4 +51,4 @@
 - [projects/web-ui/](projects/web-ui/) — 1 images
 - [projects/webkubor/](projects/webkubor/) — 10 images
 - [projects/xianling-music/](projects/xianling-music/) — 2 images
-- [projects/xiaobai-kanban/](projects/xiaobai-kanban/) — 4 images
+- [projects/xiaobai-kanban/](projects/xiaobai-kanban/) — 3 images
