@@ -4,7 +4,7 @@ title: 项目 logo 墙
 
 # 品牌素材与评审
 
-[现役标识评审](/design/logo-review.html)展示 21 项标识的浅底与深底版本，可切换背景、尺寸与查看色板；[待设计任务](/design/logo-briefs.html)提供经生产资料核对的项目清单与设计 prompt。复制按钮只复制到剪贴板，没有向任何模型转交。
+[现役标识评审](/design/logo-review.html)展示 19 项标识的浅底与深底版本，可切换背景、尺寸与查看色板；[待设计任务](/design/logo-briefs.html)提供经生产资料核对的项目清单与设计 prompt。复制按钮只复制到剪贴板，没有向任何模型转交。
 
 本表与 README 的区块均由 `tools/gallery.sh` 生成。商品和项目按 `brand/*.json` 中的 `id` 各用一个 R2 地址。浅底版用 `https://img.webkubor.online/brand/<id>/logo.svg`，有深底版时再用同目录下的 `logo-dark.svg`。
 
@@ -41,7 +41,6 @@ title: 项目 logo 墙
 | harnessweight | <img class="brand-gallery-light" src="https://img.webkubor.online/brand/harnessweight/logo.svg" width="120" height="120" alt="harnessweight logo"><img class="brand-gallery-dark" src="https://img.webkubor.online/brand/harnessweight/logo-dark.svg" width="120" height="120" alt="harnessweight logo"> | `projects/harnessweight/logo.svg` |
 | jianpu-editor | <img class="brand-gallery-light" src="https://img.webkubor.online/brand/jianpu-editor/logo.svg" width="120" height="120" alt="jianpu-editor logo"><img class="brand-gallery-dark" src="https://img.webkubor.online/brand/jianpu-editor/logo-dark.svg" width="120" height="120" alt="jianpu-editor logo"> | `projects/xianling-music/logo-light.svg` |
 | kyvault | <img class="brand-gallery-light" src="https://img.webkubor.online/brand/kyvault/logo.svg" width="120" height="120" alt="kyvault logo"><img class="brand-gallery-dark" src="https://img.webkubor.online/brand/kyvault/logo-dark.svg" width="120" height="120" alt="kyvault logo"> | `projects/kyvault/logo.svg` |
-| lite-browser | <img class="brand-gallery-light" src="https://img.webkubor.online/brand/lite-browser/logo.svg" width="120" height="120" alt="lite-browser logo"><img class="brand-gallery-dark" src="https://img.webkubor.online/brand/lite-browser/logo-dark.svg" width="120" height="120" alt="lite-browser logo"> | `projects/lite-browser/logo.svg` |
 | muse-tv | <img src="https://img.webkubor.online/brand/muse-tv/logo.svg" width="120" height="120" alt="muse-tv logo"> | `projects/muse-tv/mark-v4.svg` |
 | scorecard | <img src="https://img.webkubor.online/brand/scorecard/logo.svg" width="120" height="120" alt="scorecard logo"> | `projects/scorecard/mark-v4.svg` |
 | supercli | <img class="brand-gallery-light" src="https://img.webkubor.online/brand/supercli/logo.svg" width="120" height="120" alt="supercli logo"><img class="brand-gallery-dark" src="https://img.webkubor.online/brand/supercli/logo-dark.svg" width="120" height="120" alt="supercli logo"> | `projects/supercli/mark-v3.svg` |

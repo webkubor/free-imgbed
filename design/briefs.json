@@ -254,22 +254,6 @@
       "direction": "区分音频生成与发行准备，保持独立于 Suno 和各发行平台的身份。"
     },
     {
-      "id": "lite-browser",
-      "repo": "https://github.com/webkubor/lite-browser",
-      "sourceFiles": [
-        "README.md"
-      ],
-      "description": "极致轻量、零常驻、具身自进化的 AI 浏览器操控工具，专为 AI Agent 设计。",
-      "tone": "轻、锐、零负担",
-      "suggestedColors": [
-        "#3B82F6",
-        "#0F172A",
-        "#F8FAFC"
-      ],
-      "assetNote": "本仓尚无确认的独立标识。",
-      "direction": "可从「轻量浏览器内核 / 极简窗格」构思，避免与主流浏览器标识混淆。"
-    },
-    {
       "id": "logo-brand-designer",
       "repo": "https://github.com/webkubor/logo-brand-designer",
       "sourceFiles": [
